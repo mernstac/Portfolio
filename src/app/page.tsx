@@ -550,7 +550,7 @@ export default function Home() {
 
       {/* ── Footer ── */}
       <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-gray-500">
-        <p className="mb-2">© 2025 Arslan Khalid</p>
+        <p className="mb-2">© {new Date().getFullYear()} Arslan Khalid</p>
         <div className="flex justify-center gap-4">
           <a
             href="https://github.com/mernstac"
